@@ -15,4 +15,4 @@ BINUS UNIVERSITY
 
 ## Tautan / Link Deploy Website
 
-https://link-website-anda-yang-sudah-aktif.com
+anitomy.ryhnfir.dev

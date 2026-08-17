@@ -1,7 +1,6 @@
 "use client";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import AnatomyNavigation from "./AnatomyNavigation";
 import { AnatomyLevel } from "./data/anatomy";
 interface HeadViewProps {
   onNavigate: (level: AnatomyLevel) => void;
@@ -9,11 +8,10 @@ interface HeadViewProps {
 export default function HeadView({ onNavigate }: HeadViewProps) {
   return (
     <div className="relative w-full h-full overflow-hidden">
-      {}
       <div className="absolute inset-0 bg-[#0e0e0e]" />
-      {}
+
       <div className="absolute top-0 bottom-0 left-[28%] w-px bg-white/[0.06]" />
-      {}
+
       <motion.div
         initial={{ opacity: 0, x: -40 }}
         animate={{ opacity: 1, x: 0 }}
@@ -38,16 +36,7 @@ export default function HeadView({ onNavigate }: HeadViewProps) {
           <span className="text-sm">←</span> Kembali
         </button>
       </motion.div>
-      {}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.5, delay: 0.5 }}
-        className="absolute bottom-24 left-6 md:left-10 z-10"
-      >
-        <AnatomyNavigation level="head" onNavigate={onNavigate} />
-      </motion.div>
-      {}
+
       <div className="absolute inset-0 flex items-center justify-center pl-[10%]">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -67,7 +56,7 @@ export default function HeadView({ onNavigate }: HeadViewProps) {
             className="object-contain"
             sizes="50vw"
           />
-          {}
+
           <motion.button
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -76,12 +65,17 @@ export default function HeadView({ onNavigate }: HeadViewProps) {
             className="absolute z-10 group cursor-pointer"
             style={{ top: "34%", left: "47%" }}
           >
-            {}
-            <div className="absolute -inset-4 rounded-full border-2 border-white/30 animate-ping" style={{ animationDuration: "1.8s" }} />
-            <div className="absolute -inset-3 rounded-full border border-white/20 animate-ping" style={{ animationDuration: "1.8s", animationDelay: "0.6s" }} />
-            {}
+            <div
+              className="absolute -inset-4 rounded-full border-2 border-white/30 animate-ping"
+              style={{ animationDuration: "1.8s" }}
+            />
+            <div
+              className="absolute -inset-3 rounded-full border border-white/20 animate-ping"
+              style={{ animationDuration: "1.8s", animationDelay: "0.6s" }}
+            />
+
             <div className="absolute -inset-2 rounded-full border border-white/15" />
-            {}
+
             <motion.div
               animate={{
                 scale: [1, 1.3, 1],
@@ -94,7 +88,7 @@ export default function HeadView({ onNavigate }: HeadViewProps) {
               transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
               className="w-3.5 h-3.5 rounded-full bg-white shadow-[0_0_12px_rgba(255,255,255,0.6)] group-hover:shadow-[0_0_24px_rgba(255,255,255,0.9)] transition-shadow duration-300"
             />
-            {}
+
             <div className="absolute left-6 top-1/2 -translate-y-1/2 px-3 py-1 rounded-full bg-white/90 text-neutral-800 text-xs font-medium whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
               Mata →
             </div>

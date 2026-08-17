@@ -56,9 +56,6 @@ export default function EyeView({ onNavigate }: EyeViewProps) {
               <span className="text-sm">←</span> Kembali
             </button>
           </div>
-          <div className="hidden md:block">
-            <AnatomyNavigation level="eye" onNavigate={onNavigate} />
-          </div>
         </motion.div>
 
         <motion.div
